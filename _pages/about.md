@@ -61,7 +61,7 @@ Yinan Chen, Zongyuan Wang, Sisi Zhou\\
 
 **Quantum metrology of mixed states via purification**\\
 Sisi Zhou\\
-*<a href="https://arxiv.org/abs/2605.03975" style="color: #1616a0; text-decoration: none;">arXiv: 2605.03975</a>*
+*<a href="https://arxiv.org/abs/2605.03975" style="color: #1616a0; text-decoration: none;">arXiv: 2605.03975</a>* [accepted for QIP2027] [accepted by PRL]
 
 **Efficient learning of logical noise from syndrome data**\\
 Han Zheng, Chia-Tung Chu, Senrui Chen, Argyris Giannisis Manes, Su-un Lee, Sisi Zhou, Liang Jiang\\
